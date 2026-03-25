@@ -1,0 +1,60 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model cache (HuggingFace / SentenceTransformers)
+.cache/
+huggingface/
+sentence_transformers/
+
+# ChromaDB 
+chroma/
+chromadb/
+
+# Vector store local storage
+vectorstore/
+
+# Test artifacts
+coverage/
+htmlcov/
+
+# PDF / HTML datasets
+data/
+datasets/
+
+# Node modules 
+node_modules/
+
+
+chroma_db/
+vectorstore/
